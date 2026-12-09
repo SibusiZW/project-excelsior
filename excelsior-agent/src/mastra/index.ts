@@ -3,9 +3,11 @@ import { excelsiorAgent } from "./agents/excelsior-agent";
 import { LibSQLStore } from "@mastra/libsql";
 import { VercelDeployer } from "@mastra/deployer-vercel";
 import { wowAgent } from "./agents/wow-agent";
+import { amazeWorkflow } from "./workflows/amaze-workflow";
 
 export const mastra = new Mastra({
   agents: { excelsiorAgent, wowAgent },
+  workflows: { amazeWorkflow },
   storage: new LibSQLStore({
     id: 'excelsior-storage',
     url: process.env.TURSO_DATABASE_URL!,

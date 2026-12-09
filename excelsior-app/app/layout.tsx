@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Excelsior — Heritage Based Curriculum projects",
+  title: "Project Excelsior",
   description:
-    "Turn knowledge, stories and skills in your community into a complete school project.",
+    "An AI Agent that generate HBC Projects",
   icons: {
     icon: "/excelsior-rocket.svg",
   },

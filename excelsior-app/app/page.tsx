@@ -32,9 +32,8 @@ export default function HomePage() {
 
       <div className="relative z-10 mx-auto flex min-h-svh w-full max-w-[1440px] flex-col px-5 sm:px-8 lg:px-12">
         <header className="flex h-[76px] shrink-0 items-center justify-center sm:h-20">
-          <a
+          <div
             className="inline-flex items-center gap-2.5 rounded-md text-white no-underline outline-none focus-visible:ring-2 focus-visible:ring-[#00FF40] focus-visible:ring-offset-4 focus-visible:ring-offset-[#0000B8]"
-            href="#home"
             aria-label="Excelsior home"
           >
             <Image
@@ -46,9 +45,9 @@ export default function HomePage() {
               priority
             />
             <span className="text-xl font-semibold tracking-[-0.035em]">
-              excelsior
+              Project Excelsior
             </span>
-          </a>
+          </div>
         </header>
 
         <section
@@ -56,13 +55,6 @@ export default function HomePage() {
           id="home"
           aria-labelledby="hero-title"
         >
-          <p className="mb-5 inline-flex items-center gap-3 text-[0.7rem] font-semibold tracking-[0.1em] text-white/85 uppercase sm:text-xs">
-            <span
-              aria-hidden="true"
-              className="size-2 rounded-full bg-[#00FF40] shadow-[0_0_0_4px_rgba(0,255,64,0.14)]"
-            />
-            Heritage Based Curriculum · School projects
-          </p>
 
           <h1
             className="max-w-[12ch] text-[clamp(3.25rem,8.6vw,7rem)] leading-[0.92] font-semibold tracking-[-0.055em] text-balance"
@@ -80,9 +72,8 @@ export default function HomePage() {
           </p>
 
           <Button
-            render={<a href="#project-preview" />}
             size="lg"
-            className="mt-7 h-12 gap-3 rounded-md border-[#FF5E0E] bg-[#FF5E0E] px-5 text-base font-semibold text-black shadow-[0_8px_24px_rgba(0,0,0,0.18)] transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#FF5E0E] hover:shadow-[0_12px_28px_rgba(0,0,0,0.24)] focus-visible:ring-4 focus-visible:ring-[#00FF40]/70"
+            className="mt-7 -12 gap-3 rounded-md border-[#FF5E0E] bg-[#FF5E0E] px-5 text-base font-semibold text-white shadow-[0_8px_24px_rgba(0,0,0,0.18)] transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#FF5E0E] hover:shadow-[0_12px_28px_rgba(0,0,0,0.24)] focus-visible:ring-4 focus-visible:ring-[#00FF40]/70"
           >
             Start a project
             <ArrowRight aria-hidden="true" className="size-4" />
@@ -91,7 +82,7 @@ export default function HomePage() {
 
         <section
           aria-label="Illustrative six-stage project outline"
-          className="mx-auto mt-12 w-full max-w-4xl scroll-mt-8 sm:mt-16 lg:mt-20"
+          className="mx-auto p-6 mt-12 w-full max-w-4xl scroll-mt-8 sm:mt-16 lg:mt-20"
           id="project-preview"
         >
           <Card className="gap-0 rounded-2xl bg-[#F5F5F5] py-0 text-[#000000] shadow-[0_24px_72px_rgba(0,0,0,0.22)] ring-1 ring-white/40 [--card-spacing:--spacing(5)]">

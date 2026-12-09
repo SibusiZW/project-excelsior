@@ -6,7 +6,13 @@ import { v } from "convex/values";
 // app will continue to work.
 // The schema provides more precise TypeScript types.
 export default defineSchema({
-  numbers: defineTable({
-    value: v.number(),
+  conversations: defineTable({
+    title: v.string(),
   }),
+
+  messages: defineTable({
+    conversationId: v.id("conversations"),
+    aiMessage: v.string(),
+    humanMessage: v.string()
+  })
 });

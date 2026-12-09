@@ -51,13 +51,13 @@ export default function HomePage() {
         </header>
 
         <section
-          className="flex flex-col items-center pt-8 text-center sm:pt-12 lg:pt-14"
+          className="flex flex-col items-center pt-8 text-center motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-4 motion-safe:duration-700 motion-safe:ease-out sm:pt-12 lg:pt-14"
           id="home"
           aria-labelledby="hero-title"
         >
 
           <h1
-            className="max-w-[12ch] text-[clamp(3.25rem,8.6vw,7rem)] leading-[0.92] font-semibold tracking-[-0.055em] text-balance"
+            className="max-w-[16ch] text-[clamp(2.5rem,8.6vw,6rem)] leading-[0.92] font-semibold tracking-[-0.055em] text-balance"
             id="hero-title"
           >
             Big ideas begin
@@ -73,7 +73,7 @@ export default function HomePage() {
 
           <Button
             size="lg"
-            className="mt-7 -12 gap-3 rounded-md border-[#FF5E0E] bg-[#FF5E0E] px-5 text-base font-semibold text-white shadow-[0_8px_24px_rgba(0,0,0,0.18)] transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#FF5E0E] hover:shadow-[0_12px_28px_rgba(0,0,0,0.24)] focus-visible:ring-4 focus-visible:ring-[#00FF40]/70"
+            className="mt-7 h-12 gap-3 rounded-md border-[#FF5E0E] bg-[#FF5E0E] px-5 text-base font-semibold text-black shadow-[0_8px_24px_rgba(0,0,0,0.18)] transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:bg-[#FF5E0E] hover:shadow-[0_12px_28px_rgba(0,0,0,0.24)] focus-visible:ring-4 focus-visible:ring-[#00FF40]/70"
           >
             Start a project
             <ArrowRight aria-hidden="true" className="size-4" />
@@ -86,7 +86,7 @@ export default function HomePage() {
           id="project-preview"
         >
           <Card className="gap-0 rounded-2xl bg-[#F5F5F5] py-0 text-[#000000] shadow-[0_24px_72px_rgba(0,0,0,0.22)] ring-1 ring-white/40 [--card-spacing:--spacing(5)]">
-            <CardHeader className="flex items-center justify-between gap-4 border-b border-[#353839]/15 px-5 py-5 sm:px-7">
+            <CardHeader className="flex flex-col items-start justify-between gap-3 border-b border-[#353839]/15 px-5 py-5 sm:flex-row sm:items-center sm:gap-4 sm:px-7">
               <div>
                 <h2 className="mt-1 text-xl leading-tight font-semibold tracking-[-0.025em] sm:text-2xl">
                   One idea. Six clear stages.

@@ -87,10 +87,6 @@ export default function HomePage() {
             Start a project
             <ArrowRight aria-hidden="true" className="size-4" />
           </Button>
-
-          <p className="mt-3 text-xs leading-5 text-white/75 sm:text-sm">
-            Built for students. Rooted in local knowledge.
-          </p>
         </section>
 
         <section
@@ -101,9 +97,6 @@ export default function HomePage() {
           <Card className="gap-0 rounded-2xl bg-[#F5F5F5] py-0 text-[#000000] shadow-[0_24px_72px_rgba(0,0,0,0.22)] ring-1 ring-white/40 [--card-spacing:--spacing(5)]">
             <CardHeader className="flex items-center justify-between gap-4 border-b border-[#353839]/15 px-5 py-5 sm:px-7">
               <div>
-                <p className="text-[0.65rem] leading-5 font-bold tracking-[0.1em] text-[#0000B8] uppercase">
-                  A project takes shape
-                </p>
                 <h2 className="mt-1 text-xl leading-tight font-semibold tracking-[-0.025em] sm:text-2xl">
                   One idea. Six clear stages.
                 </h2>
@@ -115,9 +108,6 @@ export default function HomePage() {
 
             <CardContent className="grid grid-cols-1 gap-6 px-5 py-5 sm:px-7 sm:py-6 md:grid-cols-[0.8fr_1.2fr] md:gap-12">
               <div className="min-w-0 md:py-1">
-                <p className="text-[0.65rem] leading-5 font-bold tracking-[0.1em] text-[#FF5E0E] uppercase">
-                  Idea 01
-                </p>
                 <h3 className="mt-2 max-w-[13ch] text-[clamp(1.65rem,3vw,2.35rem)] leading-[1.02] font-semibold tracking-[-0.045em] text-balance">
                   Keeping local seed knowledge alive
                 </h3>
@@ -125,11 +115,6 @@ export default function HomePage() {
                   A sample starting point inspired by knowledge shared across
                   generations.
                 </p>
-                <div aria-hidden="true" className="mt-5 flex gap-1.5">
-                  <span className="h-1 w-6 rounded-full bg-[#FF5E0E]" />
-                  <span className="h-1 w-6 rounded-full bg-[#00FF40]" />
-                  <span className="h-1 w-6 rounded-full bg-[#40E0D0]" />
-                </div>
               </div>
 
               <ol className="m-0 grid list-none p-0">
@@ -152,11 +137,6 @@ export default function HomePage() {
             </CardFooter>
           </Card>
         </section>
-
-        <footer className="mt-auto flex min-h-16 items-center justify-between gap-4 pt-8 text-[0.68rem] text-white/75 sm:text-xs">
-          <span className="font-semibold text-white">Excelsior</span>
-          <span>Local knowledge, ready to grow.</span>
-        </footer>
       </div>
     </main>
   );

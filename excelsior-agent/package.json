@@ -21,6 +21,7 @@
     "@mastra/deployer-vercel": "^1.2.46",
     "@mastra/duckdb": "1.19.3",
     "@mastra/libsql": "1.33.0",
+    "@mastra/mcp": "^2.12.0",
     "@mastra/memory": "1.42.0",
     "@mastra/observability": "1.24.4",
     "zod": "^4.5.0"

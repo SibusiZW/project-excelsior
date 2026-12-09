@@ -23,6 +23,7 @@ Use the Geist Sans face already loaded by the app. Headlines use tight tracking 
 
 ## Components and layout
 
+- Build page layouts with Tailwind CSS v4 utilities and use the configured shadcn `base-vega` components from `excelsior-app/components/ui` for shared controls and surfaces.
 - Keep the landing page free of navigation links; center the wordmark in the header.
 - Use the orange filled action with a visible keyboard focus ring.
 - The project preview is one pale folio with a sample topic and a six-stage list, not a grid of equal cards.

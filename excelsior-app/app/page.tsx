@@ -37,7 +37,7 @@ export default function HomePage() {
             aria-label="Excelsior home"
           >
             <Image
-              className="size-9 drop-shadow-[2px_2px_0_#FFFFFF]"
+              className="size-9 brightness-0"
               src="/excelsior-rocket.svg"
               alt=""
               width={38}
@@ -55,14 +55,14 @@ export default function HomePage() {
           id="home"
           aria-labelledby="hero-title"
         >
-
           <h1
             className="max-w-[16ch] text-[clamp(2.5rem,8.6vw,6rem)] leading-[0.92] font-black tracking-[-0.04em] text-balance"
             id="hero-title"
           >
-            Big ideas begin
+            <span>Big ideas begin</span>
             <br />
-            <span className="bg-[#00FF40] px-2 text-[#000000]">close to home.</span>
+            
+            <span className="px-2 text-[#00FF40]">close to home.</span>
           </h1>
 
           <p className="mt-6 max-w-[58ch] text-[0.98rem] leading-7 text-white text-pretty sm:text-lg sm:leading-8">

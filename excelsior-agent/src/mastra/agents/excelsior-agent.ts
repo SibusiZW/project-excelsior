@@ -97,7 +97,22 @@ export const excelsiorAgent = new Agent({
       CHIEF DIRECTOR, CURRICULUM DEVELOPMENT AND TECHNICAL SERVICES
     ..
   `,
-  model: "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  model: [
+    {
+      model: "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      maxRetries: 3
+    },
+
+    {
+      model: "openrouter/meta/muse-ember-1.1:free",
+      maxRetries: 2
+    },
+
+    {
+      model: "openrouter/nvidia/nemotron-3.5-lightning:free",
+      maxRetries: 2
+    }
+  ],
   description: "An autonomous agent used for creating HBC projects",
   tools: await firecrawlClient.listTools(),
   memory: new Memory({})

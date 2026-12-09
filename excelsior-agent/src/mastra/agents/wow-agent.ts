@@ -105,5 +105,5 @@ export const wowAgent = new Agent({
             CHIEF DIRECTOR, CURRICULUM DEVELOPMENT AND TECHNICAL SERVICES
         ..
     `,
-    model: 'openrouter/nvidia/nemotron-3-ultra-550b-a55b:free',
+    model: 'openrouter/meta/muse-ember-1.1:free',
 })
